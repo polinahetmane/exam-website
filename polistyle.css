@@ -208,19 +208,19 @@ background-color: #610101;
 }
 
 .itinerary {
-  background-image: linear-gradient(rgba(24, 24, 24, 0.555), rgba(24, 24, 24, 0.555)), url('./images/artnouveau.jpg');
+  background-image: linear-gradient(rgba(24, 24, 24, 0.555), rgba(24, 24, 24, 0.555)), url('./images/endzelina.jpeg');
   background-size: cover;
   background-position: center;
 }
 .map {
   background: url('./images/homes.jpg');
-  background-image: linear-gradient(rgba(24, 24, 24, 0.555), rgba(24, 24, 24, 0.555)), url('./images/homes.jpg');
+  background-image: linear-gradient(rgba(24, 24, 24, 0.555), rgba(24, 24, 24, 0.555)), url('./images/nightchurch.jpeg');
   background-size: cover;
   background-position: center;
 }
 .planning {
   background: url('./images/church.jpg');
-  background-image: linear-gradient(rgba(24, 24, 24, 0.555), rgba(24, 24, 24, 0.555)), url('./images/church.jpg');
+  background-image: linear-gradient(rgba(24, 24, 24, 0.555), rgba(24, 24, 24, 0.555)), url('./images/redhouse.jpeg');
   background-size: cover;
   background-position: center;
 }
@@ -283,7 +283,7 @@ header.riga-subhero p {
 }
 
 .itin-hero {
-  background-image: linear-gradient(rgba(12, 12, 12, 0.55), rgba(12, 12, 12, 0.55)), url('./images/itinhero.avif');
+  background-image: linear-gradient(rgba(12, 12, 12, 0.55), rgba(12, 12, 12, 0.55)), url('./images/clouds.jpeg');
   background-position: center;
   background-size: cover;
   min-height: 36vh;
@@ -368,23 +368,16 @@ header.riga-subhero p {
 .plan h4 {
   font-size: 1rem;
   font-weight: 700;
-  color:#2c0000;
+  color:#460000;
   margin-top: 0;
   margin-bottom: 0.35rem;
 }
-
 
 .itinerary-text p .time {
   font-size: 0.8rem;
   font-weight: 600;
   color:#610101;
   margin-bottom: 0.65rem;
-}
-
-.daycard-row::after {
-  content: "";
-  display: block;
-  clear: both;
 }  
 
 .itinback {
@@ -404,8 +397,7 @@ header.riga-subhero p {
 }
 
 @media (max-width: 700px) {
-  .daycard-row,
-  .daycard-row .reverse {
+  .daycard-row {
     flex-direction: column;
   }
 
@@ -418,6 +410,16 @@ header.riga-subhero p {
 /* =========================================================
    ONLY ABOUT 
    ========================================================= */
+
+.hero-about {
+  background-image: linear-gradient(rgba(12, 12, 12, 0.55), rgba(12, 12, 12, 0.55)), url('./images/itinhero.avif');
+  background-position: center;
+  background-size: cover;
+  min-height: 36vh;
+  color: #f0daba;
+  border-bottom: 5px solid #610101;
+  padding-bottom: 34px;
+}
 .map-head {
   font-size: 2.2rem;
   color: #610101;
@@ -466,6 +468,7 @@ header.riga-subhero p {
 .right h4 {
   color:#f0daba;
   margin-top: 0;
+  text-align: center;
 }
 
 .clear {
