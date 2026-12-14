@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weeRiga</title>
+    <link rel="stylesheet" href="polstyle.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  </head>
+
+  <body>
+    <header class="itin-hero">
+      <div class="topbar">
+        <nav class="riga-nav">
+          <ul>
+            <li>
+              <a href="./index.html" class="riga-nav-link">Home</a>
+            </li>
+            <li>
+              <a href="./itinerary.html" class="riga-nav-link riga-nav-active">Itinerary</a>
+            </li>
+            <li>
+              <a href="./about.html" class="riga-nav-link">Map</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="subhero-content">
+        <h1>YOUR RIGA ITINERARY</h1>
+        <p> We planned your perfect weekend in Riga, be ready to explore one of the magnificent baltic cities!</p>
+      </div>
+    </header>
+
+    <main class="riga-main">
+      <section class="myyellowbox">
+        <button type="button" id="chooseday" class="button" title="Choose the day">
+         <i class="bi bi-calendar3"></i> Choose the day
+        </button>
+       
+        <div id="days" class="days">
+          <a href="#day1" id="day1Link" class="button-outline">Day One</a>
+          <a href="#day2" id="day2Link" class="button-outline">Day Two</a>
+          <a href="#day3" id="day3Link" class="button-outline">Day Three</a>
+        </div>
+      </section>
+
+    <article id="day1" class="daycard-row">
+     <img src="./imgs/artnouveau.jpg" alt="Artnouveau" class="photo">
+     <div class="itinerary-text">
+      <p>Day One</p>
+      <h3>Discover the Old Town</h3>
+      <p>Explore the charming streets of Vecrīga, visit the House of Blackheads
+      </p>   
+    </div>
+  </article>
+
+  <article id="day2" class="daycard-row reverse">
+     <div class="itinerary-text">
+      <p>Day Two</p>
+      <h3>Explore the Art Nouveau District</h3>
+      <p>Discover the unique architecture and design of Riga's Art Nouveau neighborhood.
+      </p>
+    </div>
+    <img src="./imgs/church.jpg" alt="Church" class="photo">
+  </article>
+
+  <article id="day3" class="daycard-row">
+     <img src="./imgs/homes.jpg" alt="homes" class="photo">
+     <div class="itinerary-text">
+      <p>Day Three</p>
+      <h3>Experience Local Life</h3>
+      <p>Immerse yourself in the daily life of Riga's residents and enjoy the vibrant atmosphere of the city.
+      </p>
+    </div>
+  </article>
+
+  <div class="itinback">
+   <button type="button" id="backtotop" class="button-top" title="back">
+    <i class="bi bi-arrow-up"></i> Back to top
+    </button>
+  </div>
+</main>
+
+  <footer class="footer">
+      <div class="container">
+        <p><strong>CONTACTS</strong></p>
+        <div>
+          <a href="weeRiga" title="instagram">
+            <i class="bi bi-instagram"></i> More updates on Riga's life!
+          </a>
+          <a href="mailto:weeriga@gmail.com" title="email">
+            <i class="bi bi-envelope-at"></i> Write us or..
+            <i class="bi bi-telephone"></i> Call us!
+        </div>
+      </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./java"></script>
+  </body>
+</html>
