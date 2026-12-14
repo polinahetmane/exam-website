@@ -335,6 +335,52 @@ header.riga-subhero p {
   padding: 0;
 }
 
+.badge {
+  display: inline-block;
+  background-color: #610101;
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  margin-bottom: 0.55rem;
+}
+
+.itinerary-text h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color:#610101;
+  margin-top: 0;
+  margin-bottom: 0.85rem;
+}
+
+.itinerary-text p {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color:#610101;
+  margin-bottom: 0.45rem;
+}
+
+.time {
+  margin-bottom: 0.9rem;
+}
+
+.plan h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  color:#2c0000;
+  margin-top: 0;
+  margin-bottom: 0.35rem;
+}
+
+
+.itinerary-text p .time {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color:#610101;
+  margin-bottom: 0.65rem;
+}
+
 .daycard-row::after {
   content: "";
   display: block;
