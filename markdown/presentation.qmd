@@ -3,30 +3,84 @@ title: "weeRiga"
 subtitle: "Weekend Itinerary in Riga"
 date: "2026"
 lang: en
+author: Polina Hetmane
 ---
 
-## weeRiga
-
-Weekend Itinerary in Riga
-
-Polina Hetmane · 2026
-
-![Riga](../imgs/church.jpg)
+![](../images/church.jpg)
 
 ---
 
 ## The Idea
 
-**weeRiga** is a website made for tourists that want to visit *Riga* for a weekend getawya to unplug and explore a European capital full of culture.
+**weeRiga** is a website made for tourists that want to visit *Riga* for a shor period of time and explore a European capital full of culture.
 
-It is an online guide with a **three-day itinerary** and a **map** highlighting places to visit, that are a must see, and some suggested restaurants, cafes and bars.
+---
+
+## The Idea
+
+An online guide with a **three-day itinerary** and a **map** highlighting places to visit, that are a must see, and some suggested restaurants, cafes and bars.
+
+![..](../images/artnouveau)
+
+![...](../images/homes)
 
 ---
 
 ## Technologies used
 
-The website was build with **HTML**, **CSS**, **JavaScript** and **Bootstrap Icons**, published on **Github**.
+Website built with **HTML**, **CSS**, **JavaScript** and **Bootstrap Icons**, published on **Github**.
 
 This presentation is created with **Markdown**, **Pandoc** and **Revealjs** and styled with **CSS**
 
+---
+
+## Structure
+
+The main folder contains **three HTML pages** with interactive navigation pages, a linked **CSS**, and **JavaScript**
+
+---
+
+## Structure: Subfolders
+
+Keep **images** (`../images/...`) and the **Markdown** presentation separated.
+
+---
+
+## Structure: JavaScript
+
+**JavaScript** has a code with an interactive button inside the site that allows to choose a day of the Itinerary and see its planning.
+
+![Javacode](../images/..)
+
+---
+
+## Long-Term Plans
+
+* Expand beyond *weeRiga* into a single platform for travellers across the three Baltic States and their beautiful cities.
+
+* Pair website with an **active Instagram** and **TikTok** channels: reach target audience faster
+
+---
+
+## Lessons Learnt
+
+* I learnt how to built a website
+  * make it interactive with *JavaScript*
+  * keep code clean and safe from accidental changes
+
+---
+
+## Difficulties
+* *JavaScript* code wiriting and understanding 
+* *Markdown* presentation updates through terminal (pandoc --standalone..)
+
+![codescreen](../images/..)
+
+---
+
+## AI Fair Use
+
+Generative AI tools were used purely as a learning tool and assistant for CSS code.
+
+Project by **Polina Hetmane** (**2026**), hosted on **Github**.
 
