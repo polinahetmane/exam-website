@@ -1,8 +1,5 @@
-/* =========================================================
-   1. STILI COMUNI A TUTTE LE PAGINE (Index, Itinerary, About)
-   ========================================================= */
 
-/* Fa in modo che padding e bordi non sballino le larghezze */
+/*padding e bordi non sballino le larghezze */
 
 * {
   box-sizing: border-box;
@@ -152,7 +149,7 @@ img {
    ========================================================= */
 /* Hero image principale */
 .hero-image {
-  background-image: linear-gradient(rgba(12, 21, 29, 0.555), rgba(12, 21, 29, 0.555)), url('./imgs/heroriga.jpg');
+  background-image: linear-gradient(rgba(12, 21, 29, 0.555), rgba(12, 21, 29, 0.555)), url('./images/heroriga.jpg');
   background-attachment: fixed;
   background-position: center;
   background-size: cover;
@@ -211,19 +208,19 @@ background-color: #610101;
 }
 
 .itinerary {
-  background-image: linear-gradient(rgba(24, 24, 24, 0.555), rgba(24, 24, 24, 0.555)), url('./imgs/artnouveau.jpg');
+  background-image: linear-gradient(rgba(24, 24, 24, 0.555), rgba(24, 24, 24, 0.555)), url('./images/artnouveau.jpg');
   background-size: cover;
   background-position: center;
 }
 .map {
-  background: url('./imgs/homes.jpg');
-  background-image: linear-gradient(rgba(24, 24, 24, 0.555), rgba(24, 24, 24, 0.555)), url('./imgs/homes.jpg');
+  background: url('./images/homes.jpg');
+  background-image: linear-gradient(rgba(24, 24, 24, 0.555), rgba(24, 24, 24, 0.555)), url('./images/homes.jpg');
   background-size: cover;
   background-position: center;
 }
 .planning {
-  background: url('./imgs/church.jpg');
-  background-image: linear-gradient(rgba(24, 24, 24, 0.555), rgba(24, 24, 24, 0.555)), url('./imgs/church.jpg');
+  background: url('./images/church.jpg');
+  background-image: linear-gradient(rgba(24, 24, 24, 0.555), rgba(24, 24, 24, 0.555)), url('./images/church.jpg');
   background-size: cover;
   background-position: center;
 }
@@ -286,7 +283,7 @@ header.riga-subhero p {
 }
 
 .itin-hero {
-  background-image: linear-gradient(rgba(12, 12, 12, 0.55), rgba(12, 12, 12, 0.55)), url('./imgs/itinhero.avif');
+  background-image: linear-gradient(rgba(12, 12, 12, 0.55), rgba(12, 12, 12, 0.55)), url('./images/itinhero.avif');
   background-position: center;
   background-size: cover;
   min-height: 36vh;
