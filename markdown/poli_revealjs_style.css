@@ -1,0 +1,22 @@
+
+.body,
+.reveal,
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal p,
+.reveal a {
+  background-color: beige;
+  color:rgb(112, 0, 0);
+  text-align: center;
+    }
+
+.reveal img {
+  max-width: 55%;
+  height: auto;
+    }
+
+.reveal .slide-number {
+  color:rgb(112, 0, 0);
+  background-color: transparent;
+    }

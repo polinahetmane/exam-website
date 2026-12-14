@@ -1,0 +1,32 @@
+---
+title: "weeRiga"
+subtitle: "Weekend Itinerary in Riga"
+date: "2026"
+lang: en
+---
+
+## weeRiga
+
+Weekend Itinerary in Riga
+
+Polina Hetmane · 2026
+
+![Riga](../imgs/church.jpg)
+
+---
+
+## The Idea
+
+**weeRiga** is a website made for tourists that want to visit *Riga* for a weekend getawya to unplug and explore a European capital full of culture.
+
+It is an online guide with a **three-day itinerary** and a **map** highlighting places to visit, that are a must see, and some suggested restaurants, cafes and bars.
+
+---
+
+## Technologies used
+
+The website was build with **HTML**, **CSS**, **JavaScript** and **Bootstrap Icons**, published on **Github**.
+
+This presentation is created with **Markdown**, **Pandoc** and **Revealjs** and styled with **CSS**
+
+
