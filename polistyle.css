@@ -372,44 +372,54 @@ header.riga-subhero p {
 /* =========================================================
    ONLY ABOUT 
    ========================================================= */
-.map {
-  background-color: #f0daba;
-  color:#610101;
-  padding: 1rem;
+.map-head {
+  font-size: 2.2rem;
+  color: #610101;
+  text-align: center;
+  margin-top: 0.5rem;
+  margin-bottom: 2rem;
 }
 
-.map h2 {
-  color:#610101;
+.location{
+  background-color: transparent;
+  padding: 0;
+}
+
+.box-map {
+  margin-bottom: 2rem;
 }
 
 .box-map iframe {
   width: 100%;
-  height: 260px;
+  height: 320px;
   border: 2px solid #610101;
+  display:block;
 }
 
 .columns {
-  margin-top: 1rem;
+  margin-top: 1.5rem;
 }
 
 .left {
  float: left;
  width: 48%;
  background-color:#610101;
- color: #ffffff;
+ color:#f0daba;
+ padding: 1rem;
 }
 
 .right { 
   float: right;
   width: 48%;
   background-color: #610101;
-  color:#ffffff;
+  color:#f0daba;
   padding: 1rem;
 }
 
 .left h4,
 .right h4 {
   color:#f0daba;
+  margin-top: 0;
 }
 
 .clear {
