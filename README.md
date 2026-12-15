@@ -2,7 +2,8 @@
 
 **weeRiga** a weekend travel guide and coordination website created to help travellers explore a European capital  without wasting time in organizing everything from scratch.
 
-LINKLINK
+Site:[https://polinahetmane.github.io/visit-riga/]
+Presentation:[https://polinahetmane.github.io/visit-riga/markdown/presentation.html]
 
 ## The Idea
 
@@ -20,15 +21,14 @@ Main folder contains three HTML pages, connceted through an interactive navigati
 
 ## Technologies used
 
-* **HTML, CSS and JavaScript to create an interactive  website, Bootstrap icons for icons of Contacts, Revealjs.js for project presentation and Github Pages
+* **HTML, CSS** and **JavaScript** to create an interactive  website, Bootstrap icons for icons of Contacts, Revealjs.js for project presentation and Github Pages
 
 ## How to open it
 
-### Online
-[/https://polinahetmane.github.io/visit-riga/]
+### Online[/https://polinahetmane.github.io/visit-riga/]
 
 ### Clone the repository
-and open index.html in browser: git clone [https://github.com/polinahetmane/visit-riga.git]
+and open index.html in browser: git clone[https://github.com/polinahetmane/visit-riga.git]
 
 ## Credits
 **Author:**Polina Hetmane (2026).
