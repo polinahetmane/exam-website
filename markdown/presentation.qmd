@@ -6,13 +6,11 @@ lang: en
 author: Polina Hetmane
 ---
 
-![](../images/church.jpg)
-
----
-
 ## The Idea
 
 **weeRiga** is a website made for tourists that want to visit *Riga* for a shor period of time and explore a European capital full of culture.
+
+![](../images/clouds.jpeg)
 
 ---
 
@@ -20,17 +18,15 @@ author: Polina Hetmane
 
 An online guide with a **three-day itinerary** and a **map** highlighting places to visit, that are a must see, and some suggested restaurants, cafes and bars.
 
-![..](../images/artnouveau)
-
-![...](../images/homes)
+![Interactive Map](../images/map.jpg)
 
 ---
 
 ## Technologies used
 
-Website built with **HTML**, **CSS**, **JavaScript** and **Bootstrap Icons**, published on **Github**.
+Website built with **HTML**, **CSS**, **JavaScript** and **Bootstrap Icons**, published on **GitHub**.
 
-This presentation is created with **Markdown**, **Pandoc** and **Revealjs** and styled with **CSS**
+This presentation is created with **Markdown**, **Pandoc** and **Reveal.js** and styled with **CSS**
 
 ---
 
@@ -50,7 +46,7 @@ Keep **images** (`../images/...`) and the **Markdown** presentation separated.
 
 **JavaScript** has a code with an interactive button inside the site that allows to choose a day of the Itinerary and see its planning.
 
-![Javacode](../images/..)
+![Javacode](../images/javacode.jpg)
 
 ---
 
@@ -74,13 +70,11 @@ Keep **images** (`../images/...`) and the **Markdown** presentation separated.
 * *JavaScript* code wiriting and understanding 
 * *Markdown* presentation updates through terminal (pandoc --standalone..)
 
-![codescreen](../images/..)
-
 ---
 
 ## AI Fair Use
 
-Generative AI tools were used purely as a learning tool and assistant for CSS code.
+Generative AI tools were used purely as a learning tool and assistant for CSS code and some doubts about JavaScript.
 
 Project by **Polina Hetmane** (**2026**), hosted on **Github**.
 

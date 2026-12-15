@@ -12,7 +12,7 @@
     }
 
 .reveal img {
-  max-width: 55%;
+  max-width: 75%;
   height: auto;
     }
 
@@ -20,3 +20,12 @@
   color:rgb(112, 0, 0);
   background-color: transparent;
     }
+
+.reveal section img {
+  width: auto;
+  height: auto;
+  display: block;
+  margin: 0.5em auto;
+  max-height: 500px;
+  max-width: 75%;
+}
