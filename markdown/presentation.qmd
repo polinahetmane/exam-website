@@ -1,5 +1,5 @@
 ---
-title: "presentation weeRiga"
+title: "Presentation weeRiga"
 subtitle: "Weekend Itinerary in Riga"
 date: "2026"
 lang: en

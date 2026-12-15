@@ -1,25 +1,26 @@
-
 .body,
 .reveal,
 .reveal h1,
 .reveal h2,
 .reveal h3,
+.reveal h4,
 .reveal p,
+.reveal li,
 .reveal a {
-  background-color: beige;
-  color:rgb(112, 0, 0);
+  background-color: #ffeaea;
+  color:#4b0000;
   text-align: center;
-    }
+}
 
-.reveal img {
-  max-width: 75%;
+.reveal img
+.reveal section img {
+  display: block;
   height: auto;
-    }
-
-.reveal .slide-number {
-  color:rgb(112, 0, 0);
-  background-color: transparent;
-    }
+  width: auto;
+  margin: 0.5em auto;
+  max-height: 500px;
+  max-width: 75%;
+}
 
 .reveal section img {
   width: auto;
@@ -29,3 +30,15 @@
   max-height: 500px;
   max-width: 75%;
 }
+
+.reveal .slide-number {
+  color:#4b0000;
+  background-color: #ffeaea;
+}
+
+.reveal .slides section {
+  background-color:#ffeaea;
+  color:#ffeaea;
+  text-align: center;
+}
+
