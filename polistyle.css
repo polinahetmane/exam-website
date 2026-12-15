@@ -1,11 +1,7 @@
-
-/*padding e bordi non sballino le larghezze */
-
 * {
   box-sizing: border-box;
 }
 
-/* Sfondo crema e font principale di tutta la pagina */
 html,
 body {
   margin: 0;
@@ -15,7 +11,6 @@ body {
   background-color: #fce8cb;
 }
 
-/* Titles */
 h1,
 h2,
 h3{
@@ -28,7 +23,7 @@ h1 {
   margin-top: 0;
   margin-bottom: 0.75rem;
   text-align: center;
-  color: #f0daba
+  color: #f0daba;
 }
 
 h2 {
@@ -48,22 +43,16 @@ p {
   margin-bottom: 1rem;
 }
 
-/* images fixed */
 img {
   max-width: 100%;
   height: auto;
 }
 
-/* Contenitore principale */
 .riga-main {
   max-width: 90%;
   margin: auto;
   padding: 2rem 2%;
 }
-
-/* =========================================================
-   2. BARRA DI NAVIGAZIONE IN ALTO (Tutte le pagine)
-   ========================================================= */
 
 .topbar {
   margin: auto;
@@ -73,13 +62,11 @@ img {
   align-items: center;
 }
 
-/* home buttons */
 .riga-nav ul {
   margin: 0;
   padding: 0;
 }
 
-/*!!!*/
 .riga-nav li {
   display: inline-block;
   margin-left: 0.6rem;
@@ -95,7 +82,6 @@ img {
   border: 1px solid #f0daba;
 }
 
-/*transparent buttons */
 .riga-nav-link:hover,
 .riga-nav-link:active,
 .riga-nav-active {
@@ -106,9 +92,6 @@ img {
 
 }
 
-/* =========================================================
-   3. BUTTON STYLES
-   ========================================================= */
 .button {
   display: inline-block;
   padding: 10px 20px;
@@ -144,10 +127,6 @@ img {
   color: #610101;
 }
 
-/* =========================================================
-   4. HOME PAGE
-   ========================================================= */
-/* Hero image principale */
 .hero-image {
   background-image: linear-gradient(rgba(12, 21, 29, 0.555), rgba(12, 21, 29, 0.555)), url('./images/heroriga.jpg');
   background-attachment: fixed;
@@ -173,8 +152,6 @@ img {
   margin: 0 auto 1.5rem auto;
 }
 
-/* STILE COMUNE DEI 3 BOX (DAY 1, DAY 2, DAY 3):
-   - altezza, bordo, spazio interno e colore bianco al testo di tutte e 3 le card */
 .card {
  width: 100%;
   height: 500px;
@@ -225,9 +202,6 @@ background-color: #610101;
   background-position: center;
 }
 
-/* =========================================================
-   5. ITINERARY.HTML and ABOUT.HTML
-   ========================================================= */
 header.riga-subhero {
   background-color: #610101;
   border-bottom: 5px solid #610101;
@@ -268,7 +242,6 @@ header.riga-subhero p {
   display: none;
 }
 
-/* ABOUT.HTML */
 .riga-map-frame {
   width: 100%;
   height: 320px;
@@ -276,7 +249,6 @@ header.riga-subhero p {
   display: block;
 }
 
-/* ITINERARY.HTML */
 .myyellowbox {
   padding: 1rem;
   margin-bottom: 1.5rem;
@@ -301,7 +273,6 @@ header.riga-subhero p {
   margin-top: 1.5rem;
 }
 
-/*!!!*/
 .day-menu-open {
   display: flex;
   flex-wrap: wrap;
@@ -319,7 +290,6 @@ header.riga-subhero p {
 }
 
 .daycard-row .photo {
-  float: left;
   border-radius: 20px;
   width: 25%;
   max-width: 100%;
@@ -329,7 +299,6 @@ header.riga-subhero p {
 }
 
 .daycard-row .itinerary-text {
-  float: right;
   width: 67%;
   margin: 0;
   padding: 0;
@@ -373,7 +342,7 @@ header.riga-subhero p {
   margin-bottom: 0.35rem;
 }
 
-.itinerary-text p .time {
+.itinerary-text p.time {
   font-size: 0.8rem;
   font-weight: 600;
   color:#610101;
@@ -406,10 +375,6 @@ header.riga-subhero p {
     width: 100%;
   }
 }
-
-/* =========================================================
-   ONLY ABOUT 
-   ========================================================= */
 
 .hero-about {
   background-image: linear-gradient(rgba(12, 12, 12, 0.55), rgba(12, 12, 12, 0.55)), url('./images/itinhero.avif');
@@ -475,9 +440,6 @@ header.riga-subhero p {
   clear: both;
 }
 
-/* =========================================================
-   6. FOOTER 
-   ========================================================= */
 .footer {
   background-color: #610101;
   color: #f0daba;
@@ -501,9 +463,6 @@ header.riga-subhero p {
   color: #f0daba;
 }
 
-/* =========================================================
-   7.COMPUTER VERSION
-   ========================================================= */
    @media (min-width: 750px) {
   .hero-image h1 {
     font-size: 3.4rem;
